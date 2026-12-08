@@ -7,7 +7,7 @@
 | | ФИО | GitHub | Figma (имя в профиле) |
 |---|---|---|---|
 | Номер команды | | | |
-| Студент 1 | | | |
+| Студент 1 |Стрелковский Ярослав Б  |demasterwwq-ctrl |Ярослав |
 | Студент 2 | | | |
 
 ## Файл Figma команды
@@ -15,7 +15,7 @@
 Ссылка на файл (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/UUgsszThfGjlqADZ16wzGF/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-1-Design-file-%C2%ABp31-%C2%B7-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-5%C2%BB?node-id=4-4&t=D25mm4qW1B0ThUxv-0
 ```
 
 ## Условие
